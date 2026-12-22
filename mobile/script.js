@@ -18,7 +18,7 @@ function select(thing) {
         case 2:
             if(thing == 1) linkBuilder = "https://cdn-dinde.141412.xyz/apk/DindeGDPSREPL.apk";
             else {
-                linkBuilder = "https://ios.ftp.sh/sign/DindeGDPSREPL.ipa";
+                linkBuilder = "https://ios.oops.wtf/sign/DindeGDPSREPL.ipa";
                 direct = true;
                 hideElement(document.getElementById("ioshideable"));
             }
